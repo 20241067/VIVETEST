@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>고양이 구출 작전! — Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="rescued">구출: 0 / 0</div>
+    <div id="instructions">이동: W A D, 점프: W, 드로잉: 마우스 드래그 (플레이어 주변 원 내부에서만)</div>
+  </div>
+  <div id="bossUI" class="hidden">
+    <div id="bossName">네로</div>
+    <div id="bossBarWrap"><div id="bossBar"></div></div>
+  </div>
+  <div id="overlay" class="hidden"></div>
+  <canvas id="game"></canvas>
+  <script src="main.js"></script>
+</body>
+</html>
